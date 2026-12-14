@@ -1,0 +1,201 @@
+test_index,student_id,true_class,start_class,step1_valid,step1_gap,step1_nchanged,final_class,n_steps,changes
+4398,119590,Sedang,Rendah,True,0.5985093640115721,1,Sedang,2,"[L1] study_hours_per_day: 5.2 -> 6.4 | [L2 gagal] study_hours_per_day: 6.4 -> 7.4, sleep_hours: 6.0 -> 9.0, social_media_hours: 4.4 -> 4.0"
+6008,133423,Sedang,Rendah,True,0.7158921155125785,1,Tinggi,2,[L1] study_hours_per_day: 0.2 -> 1.6 | [L2] study_hours_per_day: 1.6 -> 5.9
+5348,130583,Sedang,Sedang,True,1.0473912561419987,1,Tinggi,1,[L1] study_hours_per_day: 7.5 -> 9.6
+11945,155606,Sedang,Sedang,True,0.897763969756555,1,Tinggi,1,[L1] study_hours_per_day: 3.4 -> 5.2
+1090,160964,Sedang,Rendah,True,0.14962730131011612,1,Tinggi,1,[L1] study_hours_per_day: 5.1 -> 5.4
+4187,171267,Tinggi,Rendah,True,1.3289839559090884,2,Sedang,2,"[L1] study_hours_per_day: 5.9 -> 7.6, sleep_hours: 6.6 -> 8.1 | [L2 gagal] study_hours_per_day: 7.6 -> 8.4"
+5998,120496,Sedang,Rendah,False,2.5462323568441776,3,Rendah,1,"[L1 gagal] study_hours_per_day: 3.3 -> 5.7, social_media_hours: 3.5 -> 0.3, time_management_score: 1.9 -> 2.9"
+7760,178031,Tinggi,Rendah,True,0.8306671146613163,1,Tinggi,2,[L1] study_hours_per_day: 4.5 -> 6.2 | [L2] study_hours_per_day: 6.2 -> 7.6
+2790,166351,Rendah,Rendah,True,2.4493746420436335,3,Sedang,2,"[L1] study_hours_per_day: 3.2 -> 7.7, social_media_hours: 1.5 -> 0.1, time_management_score: 2.0 -> 2.4 | [L2 gagal] study_hours_per_day: 7.7 -> 9.9, social_media_hours: 0.1 -> 0.0, attendance_percentage: 47.7 -> 58.5"
+7157,108000,Rendah,Rendah,False,2.367673966005256,3,Rendah,1,"[L1 gagal] study_hours_per_day: 4.2 -> 6.9, social_media_hours: 2.4 -> 1.1, time_management_score: 4.6 -> 9.1"
+6716,121493,Rendah,Rendah,False,2.4714658485344607,2,Rendah,1,"[L1 gagal] study_hours_per_day: 0.6 -> 4.8, social_media_hours: 3.2 -> 1.3"
+10937,140331,Rendah,Rendah,True,0.13839377511317927,1,Tinggi,2,[L1] social_media_hours: 3.5 -> 3.3 | [L2] study_hours_per_day: 1.7 -> 4.1
+6582,112992,Rendah,Rendah,False,2.39803409426717,2,Rendah,1,"[L1 gagal] study_hours_per_day: 1.6 -> 6.4, social_media_hours: 3.5 -> 3.3"
+9311,159300,Sedang,Rendah,True,1.2468944084370668,1,Tinggi,2,[L1] study_hours_per_day: 2.1 -> 4.6 | [L2] study_hours_per_day: 4.6 -> 5.0
+9032,145728,Rendah,Rendah,True,2.891635484359338,3,Tinggi,2,"[L1] study_hours_per_day: 0.0 -> 3.3, social_media_hours: 2.1 -> 0.2, time_management_score: 3.8 -> 9.0 | [L2] study_hours_per_day: 3.3 -> 3.5"
+4613,145565,Sedang,Rendah,True,1.4962733039429084,1,Tinggi,2,[L1] study_hours_per_day: 2.9 -> 5.9 | [L2] sleep_hours: 4.1 -> 7.3
+9238,178927,Sedang,Rendah,False,1.8676073433688205,3,Rendah,1,"[L1 gagal] study_hours_per_day: 4.5 -> 7.3, social_media_hours: 0.4 -> 0.1, attendance_percentage: 52.2 -> 73.6"
+8215,122990,Sedang,Rendah,True,1.4463975183266478,1,Tinggi,1,[L1] study_hours_per_day: 1.2 -> 4.1
+9336,169379,Tinggi,Rendah,False,1.661187876907793,3,Rendah,1,"[L1 gagal] study_hours_per_day: 2.7 -> 4.1, sleep_hours: 6.4 -> 8.6, social_media_hours: 0.3 -> 0.1"
+2682,105638,Sedang,Sedang,True,0.7481366370817459,1,Tinggi,1,[L1] study_hours_per_day: 4.3 -> 5.8
+10031,125904,Rendah,Rendah,False,1.8338355240230828,3,Rendah,1,"[L1 gagal] study_hours_per_day: 2.4 -> 4.5, sleep_hours: 6.1 -> 7.8, time_management_score: 2.3 -> 4.8"
+9701,147229,Rendah,Rendah,False,2.4814522374366867,3,Rendah,1,"[L1 gagal] study_hours_per_day: 1.5 -> 3.5, sleep_hours: 4.0 -> 7.1, social_media_hours: 1.2 -> 0.0"
+902,176217,Rendah,Rendah,False,2.111976130120246,3,Rendah,1,"[L1 gagal] study_hours_per_day: 2.7 -> 6.7, social_media_hours: 1.2 -> 0.2, time_management_score: 2.5 -> 2.6"
+8608,105970,Sedang,Rendah,True,1.2298407643628007,1,Sedang,2,"[L1] study_hours_per_day: 5.9 -> 8.4 | [L2 gagal] study_hours_per_day: 8.4 -> 10.3, social_media_hours: 4.8 -> 3.5, attendance_percentage: 44.4 -> 66.0"
+422,150564,Rendah,Rendah,False,1.5277065293652101,2,Rendah,1,"[L1 gagal] study_hours_per_day: 5.0 -> 7.4, time_management_score: 5.0 -> 7.4"
+1953,153471,Tinggi,Rendah,True,0.34913040573054505,1,Tinggi,2,[L1] study_hours_per_day: 5.0 -> 5.7 | [L2] study_hours_per_day: 5.7 -> 7.1
+1998,110266,Sedang,Sedang,True,0.5899883931239467,1,Tinggi,1,[L1] study_hours_per_day: 5.6 -> 6.7
+11410,131370,Rendah,Rendah,True,1.197018680443403,1,Tinggi,1,[L1] study_hours_per_day: 4.3 -> 6.7
+6573,128940,Rendah,Rendah,False,2.143235390717698,2,Rendah,1,"[L1 gagal] sleep_hours: 4.7 -> 7.8, attendance_percentage: 66.9 -> 72.9"
+1094,135533,Sedang,Rendah,True,1.2967701047253486,1,Tinggi,2,[L1] study_hours_per_day: 5.9 -> 8.5 | [L2] study_hours_per_day: 8.5 -> 10.1
+4152,116656,Rendah,Rendah,True,1.446397524905298,1,Tinggi,2,[L1] study_hours_per_day: 1.6 -> 4.5 | [L2] attendance_percentage: 52.7 -> 76.2
+4895,123917,Tinggi,Rendah,True,1.8454037312099767,1,Tinggi,2,[L1] study_hours_per_day: 0.0 -> 3.7 | [L2] sleep_hours: 6.5 -> 7.1
+2256,150679,Tinggi,Rendah,True,0.8478882078391112,1,Tinggi,1,[L1] study_hours_per_day: 4.5 -> 6.2
+9197,112993,Tinggi,Rendah,False,1.6915863895396357,3,Rendah,1,"[L1 gagal] study_hours_per_day: 3.8 -> 5.0, sleep_hours: 5.9 -> 8.2, social_media_hours: 1.3 -> 1.0"
+5449,140237,Sedang,Rendah,True,1.3466459633417494,1,Tinggi,1,[L1] study_hours_per_day: 5.3 -> 8.0
+5085,122999,Sedang,Rendah,False,1.8952794709336487,1,Rendah,1,[L1 gagal] study_hours_per_day: 3.1 -> 6.9
+7871,141559,Sedang,Rendah,True,1.9422601614285664,2,Tinggi,2,"[L1] study_hours_per_day: 3.7 -> 6.6, sleep_hours: 5.5 -> 7.4 | [L2] study_hours_per_day: 6.6 -> 10.0"
+10684,150959,Sedang,Rendah,True,2.560176370512416,3,Tinggi,1,"[L1] study_hours_per_day: 5.4 -> 7.0, sleep_hours: 5.6 -> 8.6, social_media_hours: 4.7 -> 2.8"
+10425,141516,Rendah,Rendah,False,1.4253987849162344,2,Rendah,1,"[L1 gagal] study_hours_per_day: 4.0 -> 5.8, social_media_hours: 3.7 -> 2.1"
+3356,108559,Rendah,Rendah,True,0.0691969155297777,1,Tinggi,2,[L1] social_media_hours: 4.7 -> 4.6 | [L2] attendance_percentage: 86.2 -> 86.4
+3852,119150,Rendah,Rendah,False,2.908236147787094,2,Rendah,1,"[L1 gagal] study_hours_per_day: 1.0 -> 5.4, attendance_percentage: 53.5 -> 86.5"
+2003,106683,Sedang,Sedang,True,1.786188630370893,1,Tinggi,1,[L1] study_hours_per_day: 2.3 -> 5.9
+5982,177255,Rendah,Rendah,False,2.445798251971104,2,Rendah,1,"[L1 gagal] study_hours_per_day: 2.2 -> 5.8, social_media_hours: 4.1 -> 1.7"
+10192,117387,Rendah,Rendah,False,2.0092928939727055,3,Rendah,1,"[L1 gagal] study_hours_per_day: 3.6 -> 4.6, sleep_hours: 6.6 -> 7.4, social_media_hours: 2.8 -> 0.1"
+1540,136745,Rendah,Rendah,True,1.0473913113086282,1,Tinggi,1,[L1] study_hours_per_day: 2.7 -> 4.8
+803,138141,Rendah,Rendah,False,2.0337702068182435,2,Rendah,1,"[L1 gagal] study_hours_per_day: 2.9 -> 6.5, sleep_hours: 6.6 -> 8.0"
+8257,167078,Rendah,Rendah,True,0.7481366399357202,1,Sedang,2,"[L1] study_hours_per_day: 0.0 -> 1.5 | [L2 gagal] study_hours_per_day: 1.5 -> 6.7, social_media_hours: 2.8 -> 0.1, attendance_percentage: 71.0 -> 85.0"
+9432,110148,Tinggi,Sedang,True,1.0233689026865527,1,Tinggi,1,[L1] sleep_hours: 5.5 -> 7.0
+5470,173945,Tinggi,Sedang,True,0.1496274433463328,1,Tinggi,1,[L1] study_hours_per_day: 8.3 -> 8.6
+704,153027,Rendah,Rendah,False,3.0071957699412946,4,Rendah,1,"[L1 gagal] sleep_hours: 5.3 -> 9.0, social_media_hours: 0.5 -> 0.2, attendance_percentage: 88.3 -> 97.3, time_management_score: 5.8 -> 9.8"
+2861,166528,Tinggi,Rendah,True,1.3243108858751274,2,Tinggi,1,"[L1] study_hours_per_day: 4.0 -> 6.6, time_management_score: 1.5 -> 2.2"
+5167,139538,Tinggi,Sedang,True,0.9476397586229541,1,Tinggi,1,[L1] study_hours_per_day: 1.9 -> 3.8
+3601,113991,Tinggi,Rendah,True,0.783840231778904,1,Tinggi,2,[L1] study_hours_per_day: 5.2 -> 6.8 | [L2] study_hours_per_day: 6.8 -> 7.5
+8305,110197,Sedang,Rendah,False,2.4280093054637217,2,Rendah,1,"[L1 gagal] study_hours_per_day: 3.3 -> 7.2, social_media_hours: 2.9 -> 0.8"
+3294,122391,Tinggi,Rendah,False,2.5881738513696293,3,Rendah,1,"[L1 gagal] study_hours_per_day: 1.7 -> 5.6, sleep_hours: 6.1 -> 8.6, time_management_score: 3.4 -> 3.6"
+7910,176425,Rendah,Rendah,False,2.4668001215357123,3,Rendah,1,"[L1 gagal] study_hours_per_day: 0.7 -> 5.1, social_media_hours: 3.0 -> 1.4, attendance_percentage: 83.6 -> 87.2"
+9510,129015,Rendah,Rendah,False,2.033905367802307,2,Rendah,1,"[L1 gagal] study_hours_per_day: 3.7 -> 5.1, sleep_hours: 5.7 -> 8.5"
+1675,107665,Sedang,Sedang,True,1.3965217690111427,1,Tinggi,1,[L1] study_hours_per_day: 7.2 -> 10.0
+7255,126580,Rendah,Rendah,False,2.0012499955305585,3,Rendah,1,"[L1 gagal] study_hours_per_day: 2.7 -> 6.6, social_media_hours: 0.7 -> 0.4, time_management_score: 1.8 -> 2.5"
+5540,109168,Tinggi,Rendah,True,2.344161519367682,1,Tinggi,2,[L1] study_hours_per_day: 5.9 -> 10.6 | [L2] sleep_hours: 6.4 -> 7.5
+8727,156915,Sedang,Sedang,True,0.7629891383751193,1,Tinggi,1,[L1] study_hours_per_day: 4.8 -> 6.3
+8593,145180,Rendah,Sedang,True,0.8478881897680284,1,Tinggi,1,[L1] study_hours_per_day: 0.4 -> 2.1
+5519,170280,Rendah,Rendah,False,1.8319998576907812,3,Rendah,1,"[L1 gagal] study_hours_per_day: 4.1 -> 6.9, attendance_percentage: 63.5 -> 82.9, time_management_score: 7.0 -> 8.0"
+9819,150926,Sedang,Rendah,True,0.8977640182643127,1,Tinggi,1,[L1] study_hours_per_day: 5.5 -> 7.3
+3407,127568,Sedang,Sedang,True,0.2992546587938723,1,Tinggi,1,[L1] study_hours_per_day: 3.5 -> 4.1
+1287,177624,Rendah,Rendah,True,2.3353634523791844,2,Sedang,2,"[L1] study_hours_per_day: 0.8 -> 4.6, sleep_hours: 5.1 -> 7.1 | [L2 gagal] study_hours_per_day: 4.6 -> 6.4, social_media_hours: 2.8 -> 0.9"
+516,102379,Rendah,Rendah,True,2.190725649714636,2,Tinggi,1,"[L1] study_hours_per_day: 4.4 -> 6.3, sleep_hours: 4.4 -> 7.3"
+4376,128588,Sedang,Rendah,True,0.748136651349161,1,Tinggi,2,[L1] study_hours_per_day: 1.6 -> 3.1 | [L2] study_hours_per_day: 3.1 -> 4.0
+1678,115384,Sedang,Rendah,True,1.8952796177256372,1,Tinggi,1,[L1] study_hours_per_day: 5.4 -> 9.2
+7521,123732,Rendah,Sedang,False,2.3722155063163752,2,Sedang,1,"[L1 gagal] study_hours_per_day: 2.6 -> 5.7, social_media_hours: 3.1 -> 0.5"
+7398,174693,Rendah,Rendah,True,0.4810433344867752,1,Tinggi,2,[L1] study_hours_per_day: 4.4 -> 5.4 | [L2] study_hours_per_day: 5.4 -> 6.5
+3697,179958,Sedang,Rendah,False,2.1608866440077055,2,Rendah,1,"[L1 gagal] study_hours_per_day: 5.3 -> 9.1, social_media_hours: 2.7 -> 1.2"
+11869,166605,Rendah,Rendah,True,1.1006985988878457,1,Tinggi,2,[L1] study_hours_per_day: 4.5 -> 6.7 | [L2] study_hours_per_day: 6.7 -> 8.0
+5605,154203,Tinggi,Sedang,True,0.23743564748817533,1,Tinggi,1,[L1] study_hours_per_day: 2.2 -> 2.7
+5937,163234,Rendah,Rendah,True,0.6982608735790305,1,Tinggi,2,[L1] study_hours_per_day: 5.7 -> 7.1 | [L2] study_hours_per_day: 7.1 -> 7.9
+8074,154890,Sedang,Rendah,True,2.5770017712451616,2,Tinggi,2,"[L1] study_hours_per_day: 1.6 -> 5.8, sleep_hours: 5.8 -> 8.0 | [L2] study_hours_per_day: 5.8 -> 6.0"
+4912,134605,Tinggi,Rendah,False,2.412775105573456,3,Rendah,1,"[L1 gagal] study_hours_per_day: 3.2 -> 7.7, social_media_hours: 4.4 -> 4.3, time_management_score: 2.9 -> 5.2"
+10517,140547,Sedang,Rendah,True,0.8977639789509904,1,Sedang,2,[L1] study_hours_per_day: 2.6 -> 4.4 | [L2 gagal] study_hours_per_day: 4.4 -> 7.6
+2378,117973,Sedang,Sedang,True,0.7676441722995548,1,Tinggi,1,[L1] time_management_score: 6.3 -> 8.3
+7532,105847,Tinggi,Sedang,False,3.321750198147574,4,Sedang,1,"[L1 gagal] study_hours_per_day: 3.2 -> 6.1, social_media_hours: 4.4 -> 2.4, attendance_percentage: 51.1 -> 95.3, time_management_score: 7.9 -> 9.7"
+4339,147310,Tinggi,Sedang,True,0.44888197617135683,1,Tinggi,1,[L1] study_hours_per_day: 1.5 -> 2.4
+3908,139865,Tinggi,Rendah,True,1.8410519021714187,3,Tinggi,2,"[L1] study_hours_per_day: 3.1 -> 5.5, sleep_hours: 6.6 -> 7.3, social_media_hours: 2.6 -> 0.7 | [L2] time_management_score: 4.8 -> 9.5"
+5218,113187,Rendah,Sedang,True,1.3965217059193973,1,Tinggi,1,[L1] study_hours_per_day: 4.1 -> 6.9
+8747,169087,Tinggi,Rendah,True,1.396521855881925,1,Tinggi,1,[L1] study_hours_per_day: 5.8 -> 8.6
+6423,142071,Sedang,Rendah,True,1.2340151949994353,1,Tinggi,1,[L1] study_hours_per_day: 6.0 -> 8.5
+4021,133676,Tinggi,Rendah,False,1.8155187787823301,3,Rendah,1,"[L1 gagal] study_hours_per_day: 1.3 -> 4.9, social_media_hours: 1.8 -> 1.6, time_management_score: 2.9 -> 3.5"
+2578,128000,Rendah,Rendah,True,1.807654544796747,1,Tinggi,1,[L1] study_hours_per_day: 4.3 -> 8.0
+5236,123695,Sedang,Rendah,False,2.537123892675837,3,Rendah,1,"[L1 gagal] study_hours_per_day: 3.7 -> 4.9, sleep_hours: 5.1 -> 8.5, social_media_hours: 3.5 -> 2.3"
+1058,119799,Sedang,Sedang,True,1.3466459601718244,1,Tinggi,1,[L1] study_hours_per_day: 1.2 -> 3.9
+6645,160795,Rendah,Rendah,False,2.1549374955791274,3,Rendah,1,"[L1 gagal] study_hours_per_day: 1.8 -> 5.0, sleep_hours: 6.0 -> 8.0, social_media_hours: 1.5 -> 0.8"
+1112,130904,Rendah,Rendah,False,1.553099978216402,3,Rendah,1,"[L1 gagal] study_hours_per_day: 3.8 -> 5.2, sleep_hours: 6.6 -> 8.3, social_media_hours: 1.3 -> 0.2"
+2387,123264,Rendah,Rendah,True,1.6957764051928008,1,Tinggi,2,[L1] study_hours_per_day: 3.4 -> 6.8 | [L2] sleep_hours: 5.9 -> 7.0
+6748,152742,Sedang,Rendah,False,2.1353637859340955,3,Rendah,1,"[L1 gagal] study_hours_per_day: 3.6 -> 6.9, sleep_hours: 6.9 -> 8.3, social_media_hours: 1.7 -> 0.3"
+6385,130055,Tinggi,Rendah,True,0.8977639768109715,1,Tinggi,2,[L1] study_hours_per_day: 2.3 -> 4.1 | [L2] study_hours_per_day: 4.1 -> 5.2
+5196,105235,Sedang,Rendah,True,2.232514253013773,2,Tinggi,2,"[L1] study_hours_per_day: 1.0 -> 4.6, sleep_hours: 6.7 -> 8.6 | [L2] attendance_percentage: 72.3 -> 76.3"
+3287,144424,Sedang,Sedang,True,0.06919689811435203,1,Tinggi,1,[L1] social_media_hours: 2.2 -> 2.1
+1168,167217,Sedang,Rendah,True,1.3965216884814364,1,Tinggi,1,[L1] study_hours_per_day: 7.4 -> 10.2
+1052,166810,Rendah,Sedang,True,0.5486336490166206,1,Tinggi,1,[L1] study_hours_per_day: 8.7 -> 9.8
+9695,174550,Rendah,Rendah,True,2.3037780973282684,2,Tinggi,2,"[L1] study_hours_per_day: 3.6 -> 8.1, sleep_hours: 6.5 -> 7.2 | [L2] attendance_percentage: 70.2 -> 87.5"
+10066,124256,Rendah,Rendah,True,1.1970186449343565,1,Tinggi,1,[L1] study_hours_per_day: 3.5 -> 5.9
+6823,112848,Rendah,Rendah,False,2.993346543742672,2,Rendah,1,"[L1 gagal] study_hours_per_day: 1.9 -> 7.9, social_media_hours: 0.7 -> 0.6"
+4088,141688,Tinggi,Rendah,False,2.6263438459135595,3,Rendah,1,"[L1 gagal] study_hours_per_day: 2.2 -> 5.0, social_media_hours: 2.1 -> 0.8, time_management_score: 3.3 -> 8.6"
+11401,177319,Sedang,Rendah,True,2.730806196286551,2,Tinggi,2,"[L1] study_hours_per_day: 5.0 -> 5.2, sleep_hours: 4.0 -> 8.0 | [L2] study_hours_per_day: 5.2 -> 7.4"
+8339,128708,Sedang,Rendah,True,0.1496273241376242,1,Tinggi,2,[L1] study_hours_per_day: 3.6 -> 3.9 | [L2] study_hours_per_day: 3.9 -> 5.8
+5847,133592,Rendah,Rendah,False,1.576148553122903,3,Rendah,1,"[L1 gagal] study_hours_per_day: 3.3 -> 6.2, sleep_hours: 6.5 -> 7.3, time_management_score: 8.8 -> 9.6"
+3498,171701,Sedang,Rendah,False,2.032473495474283,2,Rendah,1,"[L1 gagal] study_hours_per_day: 1.6 -> 4.3, social_media_hours: 3.4 -> 1.2"
+8539,154440,Sedang,Rendah,True,0.29925466949397433,1,Tinggi,1,[L1] study_hours_per_day: 5.0 -> 5.6
+89,139547,Tinggi,Sedang,True,0.14962735425712417,1,Tinggi,1,[L1] study_hours_per_day: 2.6 -> 2.9
+5226,154017,Sedang,Rendah,True,1.197018601498966,1,Tinggi,1,[L1] study_hours_per_day: 4.2 -> 6.6
+9054,150101,Rendah,Rendah,False,3.4172518811352424,3,Rendah,1,"[L1 gagal] study_hours_per_day: 4.2 -> 9.5, social_media_hours: 3.0 -> 2.3, attendance_percentage: 49.0 -> 85.5"
+1935,176667,Rendah,Rendah,True,0.32208212895341676,1,Tinggi,2,[L1] study_hours_per_day: 6.3 -> 6.9 | [L2] attendance_percentage: 67.3 -> 77.9
+10146,170463,Rendah,Rendah,True,1.334591324999187,1,Tinggi,1,[L1] study_hours_per_day: 4.6 -> 7.3
+4878,111486,Sedang,Sedang,True,0.10409263594997009,1,Tinggi,1,[L1] attendance_percentage: 61.0 -> 62.8
+9822,142462,Sedang,Rendah,False,2.3490102028999504,3,Rendah,1,"[L1 gagal] study_hours_per_day: 2.6 -> 5.0, sleep_hours: 6.3 -> 8.9, social_media_hours: 4.0 -> 2.6"
+7863,107226,Rendah,Rendah,True,1.396521747135782,1,Tinggi,2,[L1] study_hours_per_day: 1.0 -> 3.8 | [L2] study_hours_per_day: 3.8 -> 5.0
+11487,157064,Rendah,Rendah,False,2.0424146844300535,2,Rendah,1,"[L1 gagal] study_hours_per_day: 3.3 -> 7.1, social_media_hours: 1.9 -> 0.8"
+5013,136834,Tinggi,Rendah,True,1.7838449674603574,2,Tinggi,1,"[L1] study_hours_per_day: 3.2 -> 6.6, social_media_hours: 3.3 -> 2.5"
+7893,109253,Tinggi,Rendah,True,0.24937887365275643,1,Tinggi,1,[L1] study_hours_per_day: 5.0 -> 5.5
+5588,151523,Rendah,Rendah,False,1.4726430090214004,2,Rendah,1,"[L1 gagal] study_hours_per_day: 7.5 -> 10.4, social_media_hours: 3.3 -> 2.9"
+6499,118808,Sedang,Rendah,False,2.531431793879603,4,Rendah,1,"[L1 gagal] study_hours_per_day: 2.4 -> 4.5, sleep_hours: 6.5 -> 7.7, social_media_hours: 3.2 -> 0.2, time_management_score: 1.9 -> 3.4"
+6135,100762,Sedang,Rendah,True,0.09975156507354885,1,Tinggi,2,[L1] study_hours_per_day: 5.1 -> 5.3 | [L2] study_hours_per_day: 5.3 -> 8.0
+8132,162006,Tinggi,Rendah,True,1.197018644934358,1,Sedang,2,"[L1] study_hours_per_day: 3.5 -> 5.9 | [L2 gagal] study_hours_per_day: 5.9 -> 8.3, social_media_hours: 4.8 -> 2.9, time_management_score: 1.9 -> 4.3"
+10153,125544,Rendah,Rendah,True,3.300654984184973,2,Tinggi,2,"[L1] study_hours_per_day: 5.2 -> 9.2, social_media_hours: 4.4 -> 0.6 | [L2] study_hours_per_day: 9.2 -> 10.5, sleep_hours: 4.4 -> 8.0"
+1830,157674,Sedang,Rendah,False,2.0356555798184184,2,Rendah,1,"[L1 gagal] study_hours_per_day: 1.4 -> 4.0, sleep_hours: 6.4 -> 8.7"
+10872,105956,Sedang,Rendah,False,2.8468125902896406,2,Rendah,1,"[L1 gagal] study_hours_per_day: 3.0 -> 8.5, social_media_hours: 4.5 -> 3.4"
+4292,163776,Rendah,Rendah,True,1.7408488577049965,2,Tinggi,2,"[L1] study_hours_per_day: 2.3 -> 5.2, social_media_hours: 4.0 -> 2.6 | [L2] study_hours_per_day: 5.2 -> 6.9, attendance_percentage: 62.0 -> 76.8"
+7919,152803,Tinggi,Rendah,True,1.8952794924930652,1,Tinggi,1,[L1] study_hours_per_day: 0.9 -> 4.7
+5300,155934,Rendah,Rendah,True,0.5985092850671352,1,Tinggi,1,[L1] study_hours_per_day: 5.1 -> 6.3
+7641,153743,Tinggi,Rendah,False,2.403187374051139,4,Rendah,1,"[L1 gagal] study_hours_per_day: 1.8 -> 3.6, sleep_hours: 5.5 -> 8.6, social_media_hours: 1.6 -> 0.7, time_management_score: 1.1 -> 2.1"
+3238,175993,Rendah,Rendah,False,2.192557348563046,3,Rendah,1,"[L1 gagal] study_hours_per_day: 3.8 -> 6.2, sleep_hours: 5.1 -> 7.7, time_management_score: 1.6 -> 2.8"
+2691,151285,Tinggi,Rendah,False,1.9755904787105418,2,Rendah,1,"[L1 gagal] study_hours_per_day: 0.0 -> 3.9, time_management_score: 8.6 -> 9.5"
+11104,118058,Sedang,Rendah,False,2.196083535197813,3,Rendah,1,"[L1 gagal] study_hours_per_day: 1.2 -> 3.2, sleep_hours: 6.2 -> 8.4, social_media_hours: 2.7 -> 0.9"
+5268,148855,Tinggi,Rendah,True,1.5032069718349594,2,Tinggi,1,"[L1] study_hours_per_day: 5.1 -> 8.0, sleep_hours: 6.6 -> 7.2"
+8023,168696,Rendah,Rendah,False,2.2754226864525307,2,Rendah,1,"[L1 gagal] study_hours_per_day: 4.3 -> 8.0, sleep_hours: 6.7 -> 8.7"
+287,176468,Tinggi,Rendah,True,0.24937888823674143,1,Tinggi,1,[L1] study_hours_per_day: 6.0 -> 6.5
+9443,130027,Sedang,Sedang,True,0.199503101907139,1,Tinggi,1,[L1] study_hours_per_day: 4.2 -> 4.6
+3846,142686,Rendah,Rendah,False,1.6230212981418615,2,Rendah,1,"[L1 gagal] study_hours_per_day: 4.2 -> 5.9, social_media_hours: 3.0 -> 1.0"
+8883,158292,Rendah,Rendah,True,0.4723439962957576,1,Tinggi,1,[L1] study_hours_per_day: 3.6 -> 4.5
+10871,146805,Rendah,Rendah,False,2.5224232881212414,4,Rendah,1,"[L1 gagal] study_hours_per_day: 2.2 -> 3.5, sleep_hours: 5.0 -> 8.0, social_media_hours: 1.6 -> 0.3, attendance_percentage: 72.5 -> 89.3"
+9247,148632,Rendah,Rendah,False,2.22212536769294,4,Rendah,1,"[L1 gagal] study_hours_per_day: 2.5 -> 5.4, social_media_hours: 4.9 -> 2.6, attendance_percentage: 66.8 -> 76.1, time_management_score: 6.3 -> 6.7"
+1907,103622,Sedang,Rendah,True,0.14962732907162565,1,Tinggi,1,[L1] study_hours_per_day: 3.9 -> 4.2
+9156,155236,Tinggi,Rendah,True,1.097267075762254,1,Tinggi,2,[L1] study_hours_per_day: 3.0 -> 5.2 | [L2] study_hours_per_day: 5.2 -> 6.6
+6640,133059,Tinggi,Sedang,False,1.8830175171222427,3,Sedang,1,"[L1 gagal] study_hours_per_day: 2.4 -> 5.4, social_media_hours: 1.6 -> 0.4, time_management_score: 2.1 -> 4.1"
+8050,145990,Tinggi,Sedang,True,0.4987577510875157,1,Tinggi,1,[L1] study_hours_per_day: 1.7 -> 2.7
+5854,106685,Tinggi,Sedang,True,0.4843782204132657,1,Tinggi,1,[L1] social_media_hours: 2.4 -> 1.7
+2838,147225,Rendah,Rendah,True,0.698260862799937,1,Tinggi,2,[L1] study_hours_per_day: 2.1 -> 3.5 | [L2] social_media_hours: 4.0 -> 0.8
+7959,108615,Sedang,Rendah,True,1.6459006705414991,1,Tinggi,1,[L1] study_hours_per_day: 3.1 -> 6.4
+9636,137672,Sedang,Sedang,True,0.4987578094234674,1,Tinggi,1,[L1] study_hours_per_day: 5.7 -> 6.7
+11514,128674,Tinggi,Sedang,False,2.3940758658334236,2,Sedang,1,"[L1 gagal] study_hours_per_day: 5.6 -> 8.2, attendance_percentage: 62.9 -> 97.7"
+4748,104552,Rendah,Rendah,False,3.3980967536867257,5,Rendah,1,"[L1 gagal] study_hours_per_day: 2.3 -> 4.2, sleep_hours: 5.9 -> 8.1, social_media_hours: 3.0 -> 0.6, screen_time: 9.7 -> 8.6, time_management_score: 2.3 -> 8.4"
+1011,178380,Sedang,Rendah,True,0.5486335811690688,1,Tinggi,2,[L1] study_hours_per_day: 6.5 -> 7.6 | [L2] study_hours_per_day: 7.6 -> 9.1
+1382,132264,Sedang,Rendah,True,1.4379540396731751,1,Tinggi,2,[L1] study_hours_per_day: 1.7 -> 4.6 | [L2] study_hours_per_day: 4.6 -> 5.0
+11391,129779,Rendah,Rendah,False,2.3072102102718612,5,Rendah,1,"[L1 gagal] study_hours_per_day: 1.1 -> 4.7, sleep_hours: 5.6 -> 7.4, social_media_hours: 0.6 -> 0.2, attendance_percentage: 46.3 -> 53.7, time_management_score: 2.5 -> 4.0"
+451,103862,Sedang,Rendah,False,1.7436328400605563,2,Rendah,1,"[L1 gagal] study_hours_per_day: 1.9 -> 5.0, time_management_score: 5.4 -> 7.5"
+8887,119722,Rendah,Rendah,True,2.0211371382599963,2,Tinggi,1,"[L1] sleep_hours: 5.7 -> 8.3, social_media_hours: 1.6 -> 0.2"
+1441,151663,Sedang,Rendah,False,2.3960943964190684,2,Rendah,1,"[L1 gagal] study_hours_per_day: 1.3 -> 4.2, sleep_hours: 6.1 -> 8.9"
+9530,114235,Rendah,Rendah,False,2.457887587418195,1,Rendah,1,[L1 gagal] study_hours_per_day: 4.3 -> 9.2
+8308,153313,Rendah,Sedang,False,1.546149085200141,1,Sedang,1,[L1 gagal] study_hours_per_day: 1.9 -> 5.0
+9948,128664,Rendah,Rendah,False,2.1968066700517634,2,Rendah,1,"[L1 gagal] study_hours_per_day: 3.0 -> 4.6, sleep_hours: 5.3 -> 8.3"
+5976,147269,Sedang,Rendah,False,1.8958093543051635,3,Rendah,1,"[L1 gagal] study_hours_per_day: 4.8 -> 8.6, attendance_percentage: 70.8 -> 71.2, time_management_score: 9.1 -> 9.2"
+9207,142625,Tinggi,Rendah,True,0.7934260772551961,1,Tinggi,1,[L1] study_hours_per_day: 4.7 -> 6.3
+5920,128360,Tinggi,Rendah,True,0.4488819926571787,1,Tinggi,2,[L1] study_hours_per_day: 5.9 -> 6.8 | [L2] study_hours_per_day: 6.8 -> 7.8
+9370,108583,Rendah,Rendah,False,2.065683629536431,3,Rendah,1,"[L1 gagal] study_hours_per_day: 1.7 -> 4.3, sleep_hours: 6.6 -> 8.4, social_media_hours: 2.0 -> 0.5"
+5584,102971,Tinggi,Rendah,False,2.742202389918422,3,Rendah,1,"[L1 gagal] study_hours_per_day: 1.3 -> 4.6, sleep_hours: 5.7 -> 7.8, social_media_hours: 2.9 -> 0.5"
+2910,175238,Sedang,Rendah,True,1.0895612779045774,1,Tinggi,2,[L1] study_hours_per_day: 4.9 -> 7.1 | [L2] study_hours_per_day: 7.1 -> 7.6
+10776,110488,Tinggi,Rendah,True,1.9451553216237032,1,Tinggi,1,[L1] study_hours_per_day: 4.0 -> 7.9
+942,131039,Rendah,Rendah,True,0.14962733428299319,1,Tinggi,2,"[L1] study_hours_per_day: 4.5 -> 4.8 | [L2] study_hours_per_day: 4.8 -> 8.3, sleep_hours: 5.5 -> 7.3"
+5154,156976,Rendah,Rendah,True,0.04987577771342832,1,Tinggi,2,[L1] study_hours_per_day: 4.2 -> 4.3 | [L2] study_hours_per_day: 4.3 -> 5.0
+11799,137561,Tinggi,Rendah,True,0.14962732889281533,1,Tinggi,2,[L1] study_hours_per_day: 7.4 -> 7.7 | [L2] study_hours_per_day: 7.7 -> 8.3
+6659,154975,Sedang,Rendah,True,2.3826583867689166,2,Tinggi,1,"[L1] study_hours_per_day: 5.3 -> 7.5, sleep_hours: 4.8 -> 7.9"
+5305,164440,Rendah,Rendah,False,2.5883995410207294,2,Rendah,1,"[L1 gagal] study_hours_per_day: 1.2 -> 4.6, social_media_hours: 3.1 -> 0.3"
+10632,146067,Rendah,Rendah,False,2.962151865863057,4,Rendah,1,"[L1 gagal] study_hours_per_day: 0.0 -> 4.2, sleep_hours: 6.9 -> 7.0, social_media_hours: 3.5 -> 0.5, time_management_score: 7.5 -> 8.2"
+9844,177027,Sedang,Rendah,True,0.14962733016153099,1,Tinggi,2,[L1] study_hours_per_day: 3.4 -> 3.7 | [L2] study_hours_per_day: 3.7 -> 5.3
+11678,134992,Tinggi,Rendah,True,1.1598180935071938,1,Sedang,2,[L1] sleep_hours: 6.5 -> 8.2 | [L2 gagal] study_hours_per_day: 3.9 -> 7.1
+5500,168018,Rendah,Sedang,True,0.3411229674058213,1,Tinggi,1,[L1] sleep_hours: 6.5 -> 7.0
+9064,166723,Rendah,Rendah,False,2.4576273784255607,2,Rendah,1,"[L1 gagal] study_hours_per_day: 3.0 -> 6.5, social_media_hours: 3.5 -> 1.0"
+756,111227,Rendah,Rendah,True,0.6483851325866489,1,Tinggi,1,[L1] study_hours_per_day: 6.6 -> 7.9
+6711,136523,Sedang,Sedang,True,3.070106656440027,1,Tinggi,1,[L1] sleep_hours: 4.5 -> 9.0
+1834,158872,Rendah,Rendah,True,1.9653020145529931,2,Sedang,2,"[L1] study_hours_per_day: 3.0 -> 5.9, sleep_hours: 6.2 -> 8.1 | [L2 gagal] study_hours_per_day: 5.9 -> 9.8, social_media_hours: 2.9 -> 2.6, attendance_percentage: 61.4 -> 76.8"
+2160,151305,Rendah,Rendah,False,2.6505099811508677,3,Rendah,1,"[L1 gagal] study_hours_per_day: 1.5 -> 5.1, social_media_hours: 2.0 -> 0.5, time_management_score: 1.1 -> 5.4"
+4884,121034,Tinggi,Rendah,True,1.4301984989807894,1,Tinggi,1,[L1] study_hours_per_day: 6.2 -> 9.1
+5185,102409,Tinggi,Sedang,True,0.8977639768109713,1,Tinggi,1,[L1] study_hours_per_day: 2.3 -> 4.1
+1537,163696,Sedang,Rendah,True,1.3243109266619895,2,Tinggi,2,"[L1] study_hours_per_day: 2.2 -> 4.8, time_management_score: 3.2 -> 3.9 | [L2] study_hours_per_day: 4.8 -> 6.1"
+8382,119116,Rendah,Rendah,True,1.8952794677631106,1,Tinggi,1,[L1] study_hours_per_day: 3.7 -> 7.5
+7526,139587,Sedang,Sedang,False,2.1767261778856133,2,Sedang,1,"[L1 gagal] study_hours_per_day: 3.4 -> 6.2, social_media_hours: 4.3 -> 1.9"
+4127,157742,Rendah,Rendah,False,2.2039935356717066,2,Rendah,1,"[L1 gagal] study_hours_per_day: 3.4 -> 7.3, time_management_score: 2.0 -> 4.7"
+7421,110401,Rendah,Rendah,True,0.49875777011012873,1,Tinggi,1,[L1] study_hours_per_day: 2.8 -> 3.8
+8158,167189,Rendah,Rendah,True,1.1970187064408337,1,Tinggi,1,[L1] study_hours_per_day: 6.9 -> 9.3
+3606,149160,Sedang,Rendah,False,0.9621254587463682,2,Rendah,1,"[L1 gagal] study_hours_per_day: 3.7 -> 5.5, social_media_hours: 0.8 -> 0.3"
+9150,152753,Tinggi,Sedang,True,0.19950314407383957,1,Tinggi,1,[L1] study_hours_per_day: 7.5 -> 7.9
+4358,142925,Tinggi,Sedang,True,0.7980124167537019,1,Tinggi,1,[L1] study_hours_per_day: 3.6 -> 5.2
+8914,141197,Rendah,Rendah,False,2.0812710166010695,2,Rendah,1,"[L1 gagal] sleep_hours: 6.1 -> 8.8, social_media_hours: 2.4 -> 1.0"
+4583,132062,Rendah,Rendah,False,2.3869964553563707,4,Rendah,1,"[L1 gagal] study_hours_per_day: 4.1 -> 5.9, sleep_hours: 5.4 -> 7.7, social_media_hours: 3.1 -> 1.1, attendance_percentage: 50.6 -> 63.0"
+9766,176494,Rendah,Rendah,True,1.0972670773475224,1,Tinggi,2,[L1] study_hours_per_day: 2.7 -> 4.9 | [L2] study_hours_per_day: 4.9 -> 7.0
+2309,140501,Rendah,Rendah,False,1.769973484782972,1,Rendah,1,[L1 gagal] study_hours_per_day: 2.3 -> 5.8
+11806,118392,Sedang,Rendah,True,0.9083037883906577,1,Tinggi,2,[L1] study_hours_per_day: 5.5 -> 7.3 | [L2] study_hours_per_day: 7.3 -> 10.4
+375,149448,Tinggi,Rendah,True,1.5344079479263626,1,Tinggi,2,[L1] study_hours_per_day: 3.7 -> 6.8 | [L2] study_hours_per_day: 6.8 -> 7.7
+7518,166136,Sedang,Rendah,True,1.546149070932718,1,Tinggi,2,[L1] study_hours_per_day: 4.6 -> 7.7 | [L2] study_hours_per_day: 7.7 -> 9.8
+11217,119642,Tinggi,Rendah,True,1.6459006382029915,1,Sedang,2,"[L1] study_hours_per_day: 1.7 -> 5.0 | [L2 gagal] study_hours_per_day: 5.0 -> 8.4, time_management_score: 3.7 -> 8.2"
+1563,112245,Tinggi,Rendah,True,1.7735579505474524,1,Tinggi,2,"[L1] study_hours_per_day: 5.8 -> 9.4 | [L2] study_hours_per_day: 9.4 -> 9.8, sleep_hours: 4.5 -> 7.0"

@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+/tmp/
+*.zip
+
+# artefak versi lama di root, digantikan artefak_v2/
+# garis miring depan penting: tanpa itu polanya ikut mencocokkan artefak_v2/models dll
+/processed/
+/graph_data/
+/models/
+/recommendation/
+
+# dokumen internal, tidak diupload
+/CLAUDE.md
+/docs/

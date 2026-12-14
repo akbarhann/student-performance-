@@ -1,0 +1,34 @@
+{
+    "seed": 42,
+    "graph_type": "undirected_weighted",
+    "node_type": "student",
+    "edge_type": "SIMILAR_HABIT",
+    "similarity": "cosine",
+    "symmetrization": "union",
+    "learning_type": "inductive",
+    "k_candidates": [
+        5,
+        10,
+        15,
+        20
+    ],
+    "k_final": 10,
+    "self_loop": false,
+    "num_nodes_train": 56000,
+    "num_nodes_val": 12000,
+    "num_nodes_test": 12000,
+    "num_features": 57,
+    "num_classes": 3,
+    "num_edges_undirected": 361338,
+    "num_edge_index_columns": 722676,
+    "homophily": 0.5337052842490965,
+    "average_degree": 12.904928571428572,
+    "density": 0.00023044926822672854,
+    "sparsity": 0.9997695507317733,
+    "connected_components": 1,
+    "label_map": {
+        "0": "Rendah",
+        "1": "Sedang",
+        "2": "Tinggi"
+    }
+}

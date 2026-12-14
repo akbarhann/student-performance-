@@ -1,0 +1,9 @@
+{
+  "model": "graphsage_v2 weighted mean",
+  "n_sample": 200,
+  "ncand": 50,
+  "validity": 0.03,
+  "avg_feature_gap": 1.112654696322749,
+  "avg_sparsity": 1.1666666666666667,
+  "reach_tinggi": 0.015
+}

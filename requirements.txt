@@ -1,0 +1,12 @@
+# torch versi cpu, wheel default pypi membawa paket cuda yang terlalu besar untuk streamlit cloud
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+streamlit==1.68.0
+torch==2.15.0
+torch-geometric==2.8.1
+scikit-learn==1.10.0
+pandas==3.1.2
+numpy==2.5.5
+matplotlib==3.11.2
+networkx==3.7
+joblib==1.6.0

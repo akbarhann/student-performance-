@@ -1,0 +1,9 @@
+{
+  "model": "graphsage_v2 tanpa previous_gpa dan dropout_risk",
+  "n_sample": 200,
+  "ncand": 50,
+  "validity": 0.625,
+  "avg_feature_gap": 1.1196097186466645,
+  "avg_sparsity": 1.2,
+  "reach_tinggi": 0.57
+}
